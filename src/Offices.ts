@@ -1,4 +1,13 @@
-import { fresno, kern, kings, madera, sacramento, sanJoaquin, stanislaus, tulare } from "./Counties";
+import {
+  fresno,
+  kern,
+  kings,
+  madera,
+  sacramento,
+  sanJoaquin,
+  stanislaus,
+  tulare,
+} from "./Counties";
 import { colors } from "./Colors";
 import type { County } from "./Counties";
 
@@ -22,30 +31,24 @@ interface Address {
 
 export const officeContact = {
   phone: "(559) 272-4874",
-  email: "admin@centralcalasthma.org"
-}
+  email: "admin@centralcalasthma.org",
+};
 
 export const offices: Array<Office> = [
   {
     title: "Modesto",
     color: colors.sanJoaquin,
     className: "san-joaquin",
-    coordinates: [37.6598898372289, -121.02975140196665],
+    coordinates: [37.64193360541801, -120.99946358829573],
     address: {
-      street: "1620 N Carpenter RD",
-      street2: "Ste D-43",
+      street: "1012 11TH ST",
+      street2: "STE 304",
       city: "Modesto",
       state: "CA",
-      zipCode: 95351
+      zipCode: 95354,
     },
-    counties: [
-      sanJoaquin,
-      stanislaus
-    ],
-    insurancs: [
-      "Health Plan of San Joaquin",
-      "Health Net"
-    ]
+    counties: [sanJoaquin, stanislaus],
+    insurancs: ["Health Plan of San Joaquin", "Health Net"],
   },
   {
     title: "Bakersfield",
@@ -56,16 +59,10 @@ export const offices: Array<Office> = [
       street: "1400 Chester Ave",
       city: "Bakersfield",
       state: "CA",
-      zipCode: 93301
+      zipCode: 93301,
     },
-    counties: [
-      kern
-    ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    counties: [kern],
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Sacramento",
@@ -77,16 +74,10 @@ export const offices: Array<Office> = [
       street2: "Suite 208",
       city: "Sacramento",
       state: "CA",
-      zipCode: 95818
+      zipCode: 95818,
     },
-    counties: [
-      sacramento
-    ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    counties: [sacramento],
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Delano",
@@ -98,16 +89,10 @@ export const offices: Array<Office> = [
       street2: "Ste C Unit 2",
       city: "Delano",
       state: "CA",
-      zipCode: 93215
+      zipCode: 93215,
     },
-    counties: [
-      kern
-    ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    counties: [kern],
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Administrative",
@@ -118,16 +103,10 @@ export const offices: Array<Office> = [
       street: "1939 North Gateway Blvd",
       city: "Fresno",
       state: "CA",
-      zipCode: 93727
+      zipCode: 93727,
     },
-    counties: [
-      fresno,
-      madera
-    ],
-    insurancs: [
-      "Anthem Blue Cross",
-      "CalViva Health"
-    ]
+    counties: [fresno, madera],
+    insurancs: ["Anthem Blue Cross", "CalViva Health"],
   },
   {
     title: "Visalia",
@@ -139,17 +118,13 @@ export const offices: Array<Office> = [
       street2: "Ste 103",
       city: "Visalia",
       state: "CA",
-      zipCode: 93291
+      zipCode: 93291,
     },
-    counties: [
-      kings,
-      tulare
-    ],
+    counties: [kings, tulare],
     insurancs: [
       "Anthem Blue Cross",
       "CalViva Health (Tulare County)",
-      "Health Net (Kings County)"
-    ]
+      "Health Net (Kings County)",
+    ],
   },
 ];
-

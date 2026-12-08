@@ -21,32 +21,29 @@ interface County {
 
 export const officeContact = {
   phone: "(559) 272-4874",
-  email: "admin@centralcalasthma.org"
-}
+  email: "admin@centralcalasthma.org",
+};
 
 export const offices: Array<Office> = [
   {
     title: "Modesto",
     address: {
-      street: "1620 N Carpenter RD, Ste D-43",
+      street: "1012 11TH ST STE 304",
       city: "Modesto",
       state: "CA",
-      zipCode: 95351
+      zipCode: 95354,
     },
     counties: [
       {
         title: "Stanislaus",
-        geojson: {}
+        geojson: {},
       },
       {
         title: "San Joaquin",
-        geojson: {}
-      }
+        geojson: {},
+      },
     ],
-    insurancs: [
-      "Health Plan of San Joaquin",
-      "Health Net"
-    ]
+    insurancs: ["Health Plan of San Joaquin", "Health Net"],
   },
   {
     title: "Bakersfield",
@@ -54,19 +51,15 @@ export const offices: Array<Office> = [
       street: "1400 Chester Ave",
       city: "Bakersfield",
       state: "CA",
-      zipCode: 93301
+      zipCode: 93301,
     },
     counties: [
       {
         title: "Kern",
-        geojson: {}
+        geojson: {},
       },
     ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Lamont",
@@ -74,19 +67,15 @@ export const offices: Array<Office> = [
       street: "9009 Weedpatch Hwy, Ste B",
       city: "Lamont",
       state: "CA",
-      zipCode: 93241
+      zipCode: 93241,
     },
     counties: [
       {
         title: "Kern",
-        geojson: {}
+        geojson: {},
       },
     ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Delano",
@@ -94,19 +83,15 @@ export const offices: Array<Office> = [
       street: "375 S Dover Parkway, Ste C Unit 2",
       city: "Delano",
       state: "CA",
-      zipCode: 93215
+      zipCode: 93215,
     },
     counties: [
       {
         title: "Kern",
-        geojson: {}
+        geojson: {},
       },
     ],
-    insurancs: [
-      "Kern Family Health Care",
-      "Health Net",
-      "kaiser"
-    ]
+    insurancs: ["Kern Family Health Care", "Health Net", "kaiser"],
   },
   {
     title: "Fresno",
@@ -114,22 +99,19 @@ export const offices: Array<Office> = [
       street: "1939 North Gateway Blvd",
       city: "Fresno",
       state: "CA",
-      zipCode: 93727
+      zipCode: 93727,
     },
     counties: [
       {
         title: "Fresno",
-        geojson: {}
+        geojson: {},
       },
       {
         title: "Madera",
-        geojson: {}
-      }
+        geojson: {},
+      },
     ],
-    insurancs: [
-      "Anthem Blue Cross",
-      "CalViva Health"
-    ]
+    insurancs: ["Anthem Blue Cross", "CalViva Health"],
   },
   {
     title: "Visalia",
@@ -137,22 +119,22 @@ export const offices: Array<Office> = [
       street: "410 W Center Ave, Ste 103",
       city: "Visalia",
       state: "CA",
-      zipCode: 93291
+      zipCode: 93291,
     },
     counties: [
       {
         title: "Tulare",
-        geojson: {}
+        geojson: {},
       },
       {
         title: "Kings",
-        geojson: {}
-      }
+        geojson: {},
+      },
     ],
     insurancs: [
       "Anthem Blue Cross",
       "CalViva Health (Tulare County)",
-      "Health Net (Kigns County)"
-    ]
+      "Health Net (Kigns County)",
+    ],
   },
 ];
